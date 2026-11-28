@@ -25,7 +25,5 @@ title: "Monster Smash & Blast"
 
 **Стек:** Unity, C#, Blender
 
-<div style="text-align: center; padding: 2em 0;">
-    <img src="assets/monster-smash-blast-machine.webp">
-    <p><em>Игровой автомат Monster Smash & Blast на площадке</em></p>
-</div>
+![](assets/monster-smash-blast-machine.webp)  
+*Игровой автомат Monster Smash & Blast на площадке*
